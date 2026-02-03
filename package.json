@@ -4,8 +4,10 @@
     "description": "Agent Evaluator & Auditor for Web3 Ideas - Multi-Ecosystem Analysis",
     "main": "dist/index.js",
     "scripts": {
-        "build": "tsc",
-        "start": "node dist/index.js",
+        "build": "npm run build:api && npm run build:web",
+        "build:api": "tsc",
+        "build:web": "cd web && npm install && npm run build",
+        "start": "node dist/api/server.js",
         "dev": "ts-node src/api/server.ts",
         "dev:web": "cd web && npm run dev",
         "dev:all": "concurrently \"npm run dev\" \"npm run dev:web\"",
