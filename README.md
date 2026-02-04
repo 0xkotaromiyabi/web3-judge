@@ -1,6 +1,6 @@
 # Web3 Judge - Agent Evaluator & Auditor for Web3 Ideas
 
-🧑‍⚖️ **Colosseum Agent Hackathon Entry**
+🧑‍⚖️
 
 An intelligent agent that evaluates Web3 project ideas from forums, providing technical, economic, and architectural feedback.
 
@@ -11,7 +11,7 @@ An intelligent agent that evaluates Web3 project ideas from forums, providing te
 - **Multi-dimensional Scoring** - Evaluates Use Case, Web3 Necessity, Tokenomics, Security, and Solana Fit
 - **Red Flag Detection** - Identifies critical issues like guaranteed profit claims, anonymous teams
 - **Recommendation Engine** - Generates actionable improvement suggestions
-- **Forum Integration** - Crawls Colosseum forum posts and generates evaluation comments
+- **Forum Integration** - Forum posts and generates evaluation comments
 
 ## Quick Start
 
@@ -177,3 +177,4 @@ PORT=3000
 ## License
 
 MIT
+
